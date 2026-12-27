@@ -24,7 +24,7 @@
   <img src="https://skillicons.dev/icons?i=docker,nginx,linux,git,github,postman&perline=8" />
 </p>
 
-## 📊 GitHub Stats
+<!-- ## 📊 GitHub Stats
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Ayuuuuur&theme=radical&hide_border=true" height="170" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayuuuuur&layout=compact&theme=radical&hide_border=true" height="170" />
@@ -44,9 +44,9 @@
 ## 📌 Projects
 <p align="center">
   <!-- Replace REPO_NAME with your real repo names -->
+  <!-- <a href="https://github.com/Ayuuuuur/REPO_NAME"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ayuuuuur&repo=REPO_NAME&theme=radical&hide_border=true" /></a>
   <a href="https://github.com/Ayuuuuur/REPO_NAME"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ayuuuuur&repo=REPO_NAME&theme=radical&hide_border=true" /></a>
-  <a href="https://github.com/Ayuuuuur/REPO_NAME"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ayuuuuur&repo=REPO_NAME&theme=radical&hide_border=true" /></a>
-</p>
+</p> --> -->
 
 ## 💬 Random Dev Quote
 <p align="center">
